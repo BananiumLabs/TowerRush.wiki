@@ -1,0 +1,18 @@
+#Bumrush
+
+**This wiki is currently designed for developers. If you are interested in playing the game, come back in several months.** 
+
+***
+
+Share your knowledge here! Create a page whenever you have learned something that others may need to know. 
+
+Click here if you need help **[Getting started]()**
+####Topics:
+ * [C# Programming]()
+ * [Unity]()
+ * [Blender]()
+ * [Git]()
+ * [General Troubleshooting]()
+ * [Textures & Assets]()
+
+
