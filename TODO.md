@@ -5,6 +5,7 @@
  - Create textures for models : Dohyun
  - Basic Music : Dohyun
  - Create submenus for play and options : Ben
+ - Create textures for main menu : Dohyun
  - Create prototype first level : Ben
  - Create player object : Ben
  - Code towers : Ben
