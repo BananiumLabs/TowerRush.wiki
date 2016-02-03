@@ -12,6 +12,9 @@
  - Basic music
 
 ##Aryan's Stuff TODO
- - Create concept wiki page ([Check here](https://help.github.com/categories/writing-on-github/) for markdown guide)
- - Design first level (create scene in Unity)
+**IN PROGRESS**
+ - Complete storyline, setting, lore, and any others relating to the game (going to be in wiki) on next line.
+ - Create concept wiki page ([Check here](https://help.github.com/categories/writing-on-github/) for markdown   guide)
+ 
+- Design first level (create scene in Unity) **doing this latererer**
 
