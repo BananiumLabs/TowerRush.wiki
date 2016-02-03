@@ -6,7 +6,7 @@
 ###[Click here](https://github.com/BenCuan/unity-game/wiki/TODO/) for the TODO List
 Share your knowledge here! Create a page whenever you have learned something that others may need to know. 
 
-Click here if you need help **[Getting started]()**
+Click here if you need help **[Getting started](https://github.com/BenCuan/unity-game/wiki/Getting-Started)**
 
 ####Topics:
  * [C# Programming]()
