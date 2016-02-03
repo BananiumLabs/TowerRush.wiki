@@ -1,12 +1,17 @@
-#List of things to do:
+#Master List of Things TODO
 
- - Make better textures : Dohyun
- - Create models for towers : Aryan
- - Create textures for models : Dohyun
- - Basic Music : Dohyun
- - Create submenus for play and options : Ben
- - Create textures for main menu : Dohyun
- - Create prototype first level : Ben
- - Create player object : Ben
- - Code towers : Ben
- - Create models for weapons : Aryan
+##Ben's Stuff TODO
+ - Create tower models **IN PROGRESS**
+ - Code player & make model
+ - Develop main menu **IN PROGRESS**
+ - Create weapons 
+
+##Dohyun's Stuff TODO
+ - Create texture for submenu button 
+ - Create textures for towers **IN PROGRESS**
+ - Basic music
+
+##Aryan's Stuff TODO
+ - Create concept wiki page ([Check here](https://help.github.com/categories/writing-on-github/) for markdown guide)
+ - Design first level (create scene in Unity)
+
