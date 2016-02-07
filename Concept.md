@@ -24,3 +24,11 @@ Every player starts with the same weapon set (basic sword and crossbow). More po
  - Conquer: Each team has a Monument. When the Monument is destroyed, the team that was controlling the Monument can no   longer respawn. The team with the last survivor wins.
  - Free For All: No teams; whoever has the most kills after 10 minutes wins.
  - CTP: Capture the enemy president: Each team has a President that is protected by one guard (spawns with SMG and Grenade Launcher). The President is defenseless except for a Nuclear Strike Suitcase that can be used once to clear all enemies on the President’s half of the map. The game is over when the President is captured and the NSS is confiscated. If the President is killed, then the team who killed him/her loses the game.
+
+####Maps
+**We need a cool system to name the maps. If you have any ideas comment in the comment thread (issue #10).**  
+ - Aryan’s design: Each side has a small maze and a spawn area. The mazes are connected to a large tower that can be climbed.
+![image](https://github.com/BenCuan/unity-game/blob/aryansBranch/Assets/Concept%20Art/AryansMap.png)
+
+ - Ben’s design: Each side has a spawn connected to a circular pathway. In the middle of the circle is a large tower that can be climbed. This tower is connected to the pathway with four smaller walkways that have no walls (so you can fall off).
+![image](https://github.com/BenCuan/unity-game/blob/aryansBranch/Assets/Concept%20Art/CircleArena.png)
