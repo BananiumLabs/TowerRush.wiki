@@ -1,0 +1,22 @@
+#THIS IS VERY IMPORTANT!!!!!
+##If your branch/fork is super messy, it will be extremely difficult to manage later on. 
+###Follow this guide to make sure that your branch is organized in a way that your stuff can be merged in easily.
+
+###POINT ONE: ASSETS FOLDER
+If it is not there already, create a folder in your branch/fork named "Assets". Inside of "Assets", create another folder with the name of the feature you are working on (OR your name). DO NOT put any files directly into Assets or the root directory!!!! You can organize your assets inside ../Assets/YOURNAME however you want.
+
+###POINT TWO: COMMITTING
+Your commit messages should be very concise and short, while still saying what you changed. Don't worry about grammar or punctuation. 
+Examples of GOOD commit messages: 
+ - Added code for level two
+ - Fixed issues with main menu
+
+Examples of BAD commit messages:
+ - I created some files that you probably want to see.
+ - Commit 2/1/16
+ - This commit adds 36 files, which include Pack.meta, Extras.cs, and Ultra.png. The main purpose of this commit was to set up the basic control scheme for the turrets.
+
+**DON'T COMMIT TO MASTER!** Commit everything to your branch, then when you are ready, make a pull request to develop. If there are merge conflicts, DON'T delete anything without asking the creator of the asset. 
+
+###POINT THREE: DELETE USELESS ITEMS
+If your scene is cluttered with experimental assets/scripts that will never be used, delete them so that people who want to look at your work don't get really confused. 
