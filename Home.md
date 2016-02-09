@@ -12,7 +12,7 @@ Click here if you need help **[Getting started](https://github.com/BenCuan/unity
 ####Topics:
  * [C# Programming]()
  * [Unity]()
- * [Blender]()
+ * [Blender](https://github.com/BenCuan/unity-game/wiki/Importing-models-from-Blender-into-Unity)
  * [Git]()
  * [General Troubleshooting]()
  * [Textures & Assets]()
