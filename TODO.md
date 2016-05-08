@@ -5,4 +5,6 @@
 - Solidify Towers
 - Fix UI Scaling
 - Add jumping
-
+- Fix Cursor
+- Add Crossbar
+- Customize Build Settings
