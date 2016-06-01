@@ -1,6 +1,6 @@
 #Bumrush
 
-**This wiki is currently designed for developers. If you are interested in playing the game, come back in several months.** 
+**This wiki is for developers. We don't have a gameplay wiki just yet; check back soon!** 
 
 ***
 ###[Click here](https://github.com/BenCuan/unity-game/wiki/Workflow-Management) for the Workflow Management Guidelines. **MUST READ!**
@@ -13,7 +13,7 @@ Click here if you need help **[Getting started](https://github.com/BenCuan/unity
  * [C# Programming]()
  * [Unity]()
  * [Blender](https://github.com/BenCuan/unity-game/wiki/Importing-models-from-Blender-into-Unity)
- * [Git]()
+ * [Git](https://github.com/BenCuan/unity-game/wiki/Workflow-Management)
  * [General Troubleshooting]()
  * [Textures & Assets]()
 
