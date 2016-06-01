@@ -1,11 +1,8 @@
 #Master List of Things TODO
 
 ###NEXT VERSION (1.1.0):
-- Fix UI Scaling
-- Add basic weapon system
-- Add basic inventory system
-- Finish player texture
-- Tune Jump Code
+
+- Team system
 
 #####DONE:
 - Make Escape Menu
@@ -14,9 +11,13 @@
 - Fix Cursor 
 - Add Crossbar 
 - Customize Build Settings
+- Fix UI Scaling
+- Tune Jump Code
+- Implement Multiplayer
 
 ###FUTURE UPDATES:
-- Implement Multiplayer
 - Controls Menu
 - Turrets
-- Team system
+- Add basic weapon system
+- Add basic inventory system
+- Finish player texture
