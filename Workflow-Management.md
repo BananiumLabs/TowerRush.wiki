@@ -2,6 +2,9 @@
 ##If your branch/fork is super messy, it will be extremely difficult to manage later on. 
 ###Follow this guide to make sure that your branch is organized in a way that your stuff can be merged in easily.
 
+###POINT ZERO: NEVER NEVER NEVER COMMIT DIRECTLY TO MASTER!!!!!!!!!
+Don't do it. This makes it impossible to auto-merge and causes a lot of pain later on. Please commit to develop or your personal branch.
+
 ###POINT ONE: ASSETS FOLDER
 If it is not there already, create a folder in your branch/fork named "Assets". Inside of "Assets", create another folder with the name of the feature you are working on (OR your name). DO NOT put any files directly into Assets or the root directory!!!! You can organize your assets inside ../Assets/YOURNAME however you want.
 
