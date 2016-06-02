@@ -1,9 +1,9 @@
 ##GET SET UP! 
-####Follow this guide to get the project code set up and running.
-####If you are already set up and need help with something, check out the [documentation pages]() (UNDER CONSTRUCTION)
+####Follow this guide to get the project up and running.
+####If you are already set up and need help with something, check out the [documentation pages](https://github.com/FewdpewGames/unity-game/wiki) (UNDER CONSTRUCTION)
 
 ###Quick Start Guide
- 1. Install [Unity Beta r18](https://unity3d.com/unity/beta/unity5.4.0b18) [Git](https://git-scm.com/) (git is optional).
+ 1. Install [Unity Beta r18](https://unity3d.com/unity/beta/unity5.4.0b18) and [Git](https://git-scm.com/) (git is optional).
  2. While Unity is installing, create a new [Unity Cloud profile](https://build.cloud.unity3d.com) and email one of us to get access to the Cloud Build Team. 
  3. Open Unity and log in to your account. There should be an "on the disk" section. Click that, then click on Bumrush.
  4. Save Bumrush to a folder of your choice.
